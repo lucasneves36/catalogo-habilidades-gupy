@@ -158,53 +158,15 @@ Três regras para esta entrega:
   não invente — marque [NÚMERO?] para eu preencher.
 ```
 
-### Versão com os anúncios da sua vaga
-
-Sem os anúncios da vaga que você quer, nenhuma IA sabe o que aquela vaga pede — qualquer ordenação por "relevância" é chute. Para o método completo, junte de 10 a 15 descrições de vagas reais do seu cargo-alvo num `anuncios.txt` e acrescente antes da Entrega 1:
-
-```
-ENTREGA 0 — O que o cargo-alvo pede
-Leia os anúncios e extraia os termos técnicos, ferramentas, normas e
-responsabilidades que aparecem. Conte em quantos anúncios cada termo
-aparece e me entregue em ordem decrescente de frequência.
-
-Depois compare com o meu currículo e liste os termos frequentes nos
-anúncios que NÃO têm respaldo na minha experiência. Não tente
-encaixá-los: só me diga quais são e em quantos anúncios aparecem.
-```
-
----
-
 ## Por que isso importa
 
 Segundo a documentação da Gupy, a ordenação lê dois campos do seu perfil:
 
 > "A ordenação é uma leitura técnica das informações disponibilizadas no seu perfil, nos campos Experiência e Habilidades."
 
-E sobre como ela lê:
-
-> "Diferente de sistemas antigos de filtragem, que buscavam palavras-chave de maneira rígida, a tecnologia da Gupy entende contexto"
-
-Ou seja: **empilhar palavra-chave não funciona.** O catálogo serve para você usar o vocabulário que a plataforma reconhece — no campo Habilidades, onde o nome exato é obrigatório, e na descrição da experiência, dentro de frases que uma pessoa consiga ler.
-
-A ordenação também **não elimina ninguém**. Quem reprova são os requisitos obrigatórios e as perguntas eliminatórias da vaga. Estar bem posicionado não contrata: faz você ser lido primeiro.
-
 Fontes:
 
 - [Como funciona a ordenação da Gupy](https://www.gupy.io/blog-do-emprego/como-funciona-a-ordenacao-da-gupy)
-- [Ordenação de pessoas candidatas: guia completo](https://www.gupy.io/blog-do-emprego/algoritmo-de-pessoas-candidatas)
-
----
-
-## Limitações e o que não foi verificado
-
-- **A extração usou uma sessão logada** (`credentials: 'include'`). Não testei se o endpoint responde sem login.
-- **Não testei se o campo aceita texto livre** fora do catálogo. A afirmação de que ele é fechado vem do comportamento do autocomplete, não de uma recusa observada.
-- **O parâmetro `searchMode=synonyms-autocomplete` não foi decifrado.** Chamado isoladamente, retorna vazio. O nome sugere uma tabela de sinônimos, mas isso é leitura do nome do parâmetro, não evidência.
-- **A busca do campo devolve no máximo 10 resultados por consulta.** É por isso que o catálogo parece menor do que é.
-- **Esta é uma foto de 16/12/2026.** A Gupy pode adicionar ou remover entradas a qualquer momento.
-
----
 
 ## Aviso
 
