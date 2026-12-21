@@ -1,6 +1,6 @@
 # Catálogo de habilidades da Gupy
 
-As **5.169 habilidades** que a Gupy aceita no campo "Habilidades" do currículo, extraídas do próprio autocomplete da plataforma.
+As **5.169 palavras-chave** que a Gupy aceita no campo "Habilidades" do currículo, extraídas do próprio autocomplete da plataforma.
 
 O campo não é texto livre: ele busca numa lista fechada. Se o nome que você digita não é o nome que está lá, não é a mesma habilidade. Este repositório tem a lista inteira, o método de extração e um prompt para cruzar seu currículo com ela.
 
@@ -98,8 +98,6 @@ a.click();
 ---
 
 ## Como usar
-
-O campo aceita **até 30 habilidades** — o contador da própria página marca "30 de 30" quando cheio. Escolher quais é o problema real.
 
 Suba no Claude ou no ChatGPT o seu currículo exportado da Gupy (**Minha conta → Baixar dados da sua conta**) junto com `habilidades-gupy.txt`, e cole o prompt abaixo.
 
