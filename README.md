@@ -131,7 +131,7 @@ siglas e parênteses — o campo da Gupy só aceita os nomes do catálogo.
 
 Monte esta tabela:
 
-| Termo no meu currículo | Nome exato no catálogo |
+| Termo no meu currículo | Nome exato no catálogo | Experiencias
 
 Não ordene por importância e não escolha por mim: você não tem como
 saber o que a minha vaga-alvo pede. Me entregue a tabela completa
